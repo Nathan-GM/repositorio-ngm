@@ -10,4 +10,6 @@ En este README se van recogiendo las distintas acciones que se van haciendo.
 5. Como PROGRAMADOR/TESTER se crea un fork del repositorio.
 6. Como PROGRAMADOR/TESTER se clona el repositorio del manager, no el de FORK.
 7. Se crean las ramas feature-Triangulo y feature-Circulo
-8. Se crean las clases asociadas a triangulo.
+8. Se crean Triangulo.java
+9. Se crea Circulo.java
+10. Se crea la interfaz Figura.java
