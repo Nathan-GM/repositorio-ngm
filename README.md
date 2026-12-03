@@ -13,3 +13,5 @@ En este README se van recogiendo las distintas acciones que se van haciendo.
 8. Se crean Triangulo.java
 9. Se crea Circulo.java
 10. Se crea la interfaz Figura.java
+11. Se crea la clase Cuadrado.java
+12. Se crea el test de Cuadrado.java
